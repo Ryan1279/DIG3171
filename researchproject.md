@@ -20,21 +20,18 @@ My research topic explores the uses of AI in our education and highlights the go
 
 
 # Works Cited
+Works Cited:
 
-(add HTML code to do the hanging indentation, as seen below)
+Ariel Han, Xiaofei Zhou, Zhenyao Cai, Shenshen Han, Richard Ko, Seth Corrigan, and Kylie A Peppler. 2024. Teachers, Parents, and Students' perspectives on Integrating Generative AI into Elementary Literacy Education. In Proceedings of the 2024 CHI Conference on Human Factors in Computing Systems (CHI '24). Association for Computing Machinery, New York, NY, USA, Article 678, 1–17. https://doi.org/10.1145/3613904.3642438
 
-<style>
-  .works-cited {
-    margin-left: 2em;
-    text-indent: -2em;
-    line-height: 1.5;
-  }
-</style>
 
-<p class="works-cited">
-  Lastname, Firstname. <em>Book Title</em>. Press, 2025.
-</p>
+Williamson, B., & Eynon, R. (2020). Historical threads, missing links, and future directions in AI in education. Learning, Media and Technology, 45(3), 223–235. https://doi.org/10.1080/17439884.2020.1798995
 
-<p class="works-cited">
-  Doe, Jane. "Journal Article.” <em>Journal Name</em>, vol. 15, no. 2, 2025, pp. 45–67.
-</p>
+Nino Popkhadze (2021). The Good, The Bad and The Ugly: AI in the Higher Education. https://doi.org/10.37450/ht.107896
+
+Sana Bouras (2024). AI and the Bad Teacher Dilemma (39-57). https://drive.google.com/file/d/1DKsvBEot_5mRI8cLj5IjUQWpHyJvl94l/view?usp=sharing
+
+Tina Nur Fitria (2021). Artificial Intelligence (AI) In Education: Using AI Tools for Teaching and
+Learning Process (134-145). https://www.memphis.edu/publichealth/pdf-ai/teaching-and-learning/teaching-and-learning-1.pdf
+
+
