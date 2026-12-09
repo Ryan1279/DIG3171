@@ -18,7 +18,7 @@ The official syllabus is available [in Webcourses.](https://webcourses.ucf.edu/c
 - [Distant Reading Project](distantreading.md)
 - [Digital Narrative/Game](game.html)
 - [Tracery HTML Project](tracery.html)
-- [Tracery Updated With AI Project](Tracery With AI.html)
+- <h1> <a href="Tracery With AI.html"> My updated tracery project </a> </h1>
 - [Research Project](researchproject.md)
   
 ---  
