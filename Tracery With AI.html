@@ -1,302 +1,279 @@
 <!DOCTYPE html>
 <html>
-	<head>
-<p> <a href="https://github.com/Ryan1279/DIG3171">Home</a>
-<p> This template was copied from <a href="https://iloveepoetry.org/creative/tracery2htmltemplate.html">Leonardo Flores's page</a> and modified for this class.</p>
-  <meta charset="UTF-8">
-  <title>integration of AI into students work </title>
-</head>
-	<body>
-
-
-<!--
-Tracery to HTML Template
-Copyright 2023 Leonardo Flores
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
-The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
-THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
--->
-	
-
-<style>
-    body {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: flex-start;
-        height: 100vh;
-        font-family: Arial, sans-serif;
-        margin: 0;
-        padding: 0;
-        background-color: GoldenRod;
-    }
-    
-    #title-container {
-        width: 100%;
-        text-align: center;
-        max-height: 300px;
-		font-size: 4em;
-    }
-    
-    @media (max-width: 600px) {
-        #title-container {
-            max-height: 200px;
+<head>
+    <meta charset="UTF-8">
+    <title>integration of AI into students work</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            height: 100vh;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: GoldenRod;
         }
-        
+             
+        #title-container {
+            width: 100%;
+            text-align: center;
+            max-height: 300px;
+            font-size: 4em;
+        }
+             
+        @media (max-width: 600px) {
+            #title-container {
+                max-height: 200px;
+            }
+                     
+            #text-container {
+                width: 100%;
+            }
+        }
+             
         #text-container {
+            text-align: center;
+            font-size: 1.5em;
+            color: #431bf7c6;
+            margin: auto; /* Center horizontally and vertically */
+            border: 0px solid black; /* Change 0px to your desired border thickness, if desired */
+            padding: 10px;
+            width: 600px;
+        }
+
+        /* CSS for buttons and modal */
+        #button-container {
+            position: fixed;
+            bottom: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            text-align: center;
             width: 100%;
         }
-    }
-    
-    #text-container {
-        text-align: center;
-        font-size: 1.5em;
-        color: #431bf7c6;
-        margin: auto; /* Center horizontally and vertically */
-        border: 0px solid black; /* Change 0px to your desired border thickness, if desired */
-        padding: 10px;
-        width: 600px;
-    }
+             
+        .button {
+            margin: 10px;
+            font-size: 2em;
+        }
+            
+        .modal {
+            display: none; /* Hidden by default */
+            position: fixed; /* Stay in place */
+            z-index: 1; /* Sit on top */
+            left: 0;
+            top: 0;
+            width: 100%; /* Full width */
+            height: 100%; /* Full height */
+            overflow: auto; /* Enable scroll if needed */
+            background-color: rgb(0,0,0); /* Fallback color */
+            background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
+        }
 
-    /* CSS for buttons and modal */
-    #button-container {
-        position: fixed;
-        bottom: 10px;
-        left: 50%;
-        transform: translateX(-50%);
-        text-align: center;
-        width: 100%;
-    }
-    
-    .button {
-        margin: 10px;
-        font-size: 2em;
-    }
-	
-    .modal {
-        display: none; /* Hidden by default */
-        position: fixed; /* Stay in place */
-        z-index: 1; /* Sit on top */
-        left: 0;
-        top: 0;
-        width: 100%; /* Full width */
-        height: 100%; /* Full height */
-        overflow: auto; /* Enable scroll if needed */
-        background-color: rgb(0,0,0); /* Fallback color */
-        background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
-    }
+        .modal-content {
+            background-color: #fefefe;
+            margin: 15% auto; /* 15% from the top and centered */
+            padding: 20px;
+            border: 1px solid #888;
+            width: 80%; /* Could be more or less, depending on screen size */
+            font-size: 2.5em;
+        }
 
-    .modal-content {
-        background-color: #fefefe;
-        margin: 15% auto; /* 15% from the top and centered */
-        padding: 20px;
-        border: 1px solid #888;
-        width: 80%; /* Could be more or less, depending on screen size */
-        font-size: 2.5em;
-    }
+        /* The Close Button */
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <header style="text-align: center; padding: 10px; width: 100%;">
+        <p><a href="https://github.com/Ryan1279/DIG3171">Home</a></p>
+        <p>This template was copied from <a href="https://iloveepoetry.org/creative/tracery2htmltemplate.html">Leonardo Flores's page</a> and modified for this class.</p>
+    </header>
 
-    /* The Close Button */
-    .close {
-        color: #aaa;
-        float: right;
-        font-size: 28px;
-        font-weight: bold;
-    }
-</style>
-    </head>
-    <body>
-		<div id="title-container">Tracery Fun!</div>
+    <div id="title-container">Tracery Fun!</div>
+    <div id="text-container">This engine teach you the basics of Tracery grammar!</div>
+    <div id="button-container">
+        <button class="button" onclick="displayAbout()">About</button>
+        <button class="button" onclick="displayString()">Regenerate</button>
+    </div>
 
-        <div id="text-container">This engine teach you the basics of Tracery grammar!</div>
-
-        <div id="button-container">
-            <button class="button" onclick="displayAbout()">About</button>
-            <button class="button" onclick="displayString()">Regenerate</button>
+    <div id="myModal" class="modal">
+        <!-- Replace the statement below with your abstract. -->
+        <div class="modal-content">
+            <span class="close">×</span>
+            <p>With AI being so easily acceptable to whoever watnts to use it, the use of it in schools is going up. This is a study that shows what AI in schools could mean for the future of learning.</p>
         </div>
+    </div>
 
-        <div id="myModal" class="modal">
-            <!-- Replace the statement below with your abstract. -->
-            <div class="modal-content">
-                <span class="close">×</span>
-                <p> With AI being so easily acceptable to whoever watnts to use it, the use of it in schools is going up. This is a study that shows what AI in schools could mean for the future of learning.
-				</p> 
-            </div>
-        </div>
-    <script> /* In the var immediately below, copy-paste your Tracery/CBDQ JSON between the {} brackets */
-    var obj = {
-      
-	
-  
-  "origin": [
-    "The integration of #ai_tech# into the work of #student_group# is #outcome#.",
-    "#student_group.capitalize# may use #ai_tech# to #purpose#.",
-    "In #academic_setting#, #ai_tech# is sometimes used for #purpose#.",
-    "Educators and students have expressed differing views about the role of #ai_tech# in #academic_setting#.",
-    "Some #student_group# describe #ai_tech# as #perception#.",
-    "Questions about #topic# have emerged alongside the use of #ai_tech# in education.",
-    "#student_group.capitalize# are increasingly encountering #ai_tech#, with outcomes that are often described as #outcome#.",
-    "The use of #ai_tech# in #academic_setting# is #outcome#."
-  ],
+    <script>
+    /* In the var immediately below, copy-paste your Tracery/CBDQ JSON between the {} brackets */
+    var obj = {        	      
+      "origin": [
+         "The integration of #ai_tech# into the work of #student_group# is #outcome#.",
+         "#student_group.capitalize# may use #ai_tech# to #purpose#.",
+         "In #academic_setting#, #ai_tech# is sometimes used for #purpose#.",
+         "Educators and students have expressed differing views about the role of #ai_tech# in #academic_setting#.",
+         "Some #student_group# describe #ai_tech# as #perception#.",
+         "Questions about #topic# have emerged alongside the use of #ai_tech# in education.",
+         "#student_group.capitalize# are increasingly encountering #ai_tech#, with outcomes that are often described as #outcome#.",
+         "The use of #ai_tech# in #academic_setting# is #outcome#."
+      ],    
+      "student_group": [
+         "high school students",
+         "college students",
+         "undergraduates",
+         "young writers",
+         "researchers",
+         "graduate students",
+         "online learners",
+         "student journalists",
+         "English majors",
+         "STEM students"
+      ],    
+      "ai_tech": [
+         "large language models",
+         "AI writing assistants",
+         "generative AI tools",
+         "chatbots",
+         "AI research assistants",
+         "machine-learning systems",
+         "automated tutoring platforms",
+         "predictive text generators"
+      ],    
+      "purpose": [
+         "brainstorm ideas",
+         "generate draft text",
+         "summarize information",
+         "review written work",
+         "organize research notes",
+         "explore possible approaches to an assignment",
+         "improve grammar and style",
+         "develop project proposals"
+      ],    
+      "academic_setting": [
+         "classrooms",
+         "universities",
+         "research environments",
+         "writing workshops",
+         "online learning environments",
+         "academic conferences"
+      ],    
+      "perception": [
+         "a useful tool",
+         "a source of assistance",
+         "a subject of debate",
+         "a new educational technology",
+         "a resource for generating ideas",
+         "a productivity tool",
+         "a valuable research aid"
+      ],    
+      "topic": [
+         "authorship",
+         "academic integrity",
+         "student learning",
+         "the role of technology in education",
+         "responsible AI use",
+         "critical thinking",
+         "writing practices",
+         "intellectual ownership"
+      ],    
+      "outcome": [
+         "a topic of ongoing discussion in education",
+         "raising questions about authorship and originality",
+         "prompting debate about academic integrity",
+         "changing how some students approach writing tasks",
+         "encouraging conversations about responsible technology use",
+         "viewed by some educators as a useful learning aid",
+         "seen by some students as a productivity tool",
+         "introducing new considerations for classroom assessment",
+         "associated with both opportunities and challenges for learning",
+         "leading educators to reexamine existing teaching practices",
+         "contributing to discussions about the future of academic work",
+         "being explored as a tool for supporting student learning"
+      ]
+    };
 
-  "student_group": [
-    "high school students",
-    "college students",
-    "undergraduates",
-    "young writers",
-    "researchers",
-    "graduate students",
-    "online learners",
-    "student journalists",
-    "English majors",
-    "STEM students"
-  ],
+    function generateString(rule) {
+       return expandRule(rule);
+    }
 
-  "ai_tech": [
-    "large language models",
-    "AI writing assistants",
-    "generative AI tools",
-    "chatbots",
-    "AI research assistants",
-    "machine-learning systems",
-    "automated tutoring platforms",
-    "predictive text generators"
-  ],
+    function expandRule(rule) {
+       var result = rule;
+       var match = /#(\w+(?:\.\w+)*)#/.exec(result);
+       while (match) {
+         var tag = match[1];
+         var replacement = handleTag(tag);
+         result = result.replace(match[0], replacement);
+         match = /#(\w+(?:\.\w+)*)#/.exec(result);
+       }
+       return result;
+    }
 
-  "purpose": [
-    "brainstorm ideas",
-    "generate draft text",
-    "summarize information",
-    "review written work",
-    "organize research notes",
-    "explore possible approaches to an assignment",
-    "improve grammar and style",
-    "develop project proposals"
-  ],
+    function handleTag(tag) {
+       var parts = tag.split('.');
+       var key = parts[0];
+       var modifiers = parts.slice(1);
+          
+       if (!obj[key]) return "#" + tag + "#";
+          
+       var selected = obj[key][Math.floor(Math.random() * obj[key].length)];
+       var result = expandRule(selected);
+          
+       // Apply modifiers
+       if (modifiers.includes('capitalize') && result.length > 0) {
+         result = result.charAt(0).toUpperCase() + result.slice(1);
+       }
+          
+       return result;
+    }
 
-  "academic_setting": [
-    "classrooms",
-    "universities",
-    "research environments",
-    "writing workshops",
-    "online learning environments",
-    "academic conferences"
-  ],
-
-  "perception": [
-    "a useful tool",
-    "a source of assistance",
-    "a subject of debate",
-    "a new educational technology",
-    "a resource for generating ideas",
-    "a productivity tool",
-    "a valuable research aid"
-  ],
-
-  "topic": [
-    "authorship",
-    "academic integrity",
-    "student learning",
-    "the role of technology in education",
-    "responsible AI use",
-    "critical thinking",
-    "writing practices",
-    "intellectual ownership"
-  ],
-
-  "outcome": [
-    "a topic of ongoing discussion in education",
-    "raising questions about authorship and originality",
-    "prompting debate about academic integrity",
-    "changing how some students approach writing tasks",
-    "encouraging conversations about responsible technology use",
-    "viewed by some educators as a useful learning aid",
-    "seen by some students as a productivity tool",
-    "introducing new considerations for classroom assessment",
-    "associated with both opportunities and challenges for learning",
-    "leading educators to reexamine existing teaching practices",
-    "contributing to discussions about the future of academic work",
-    "being explored as a tool for supporting student learning"
-  ]
-}
-
- 
-function generateString(rule) {
-  return expandRule(rule);
-}
-
-function expandRule(rule) {
-  var result = rule;
-  var match = /#(\w+(?:\.\w+)*)#/.exec(result);
-  while (match) {
-    var tag = match[1];
-    var replacement = handleTag(tag);
-    result = result.replace(match[0], replacement);
-    match = /#(\w+(?:\.\w+)*)#/.exec(result);
-  }
-  return result;
-}
-
-function handleTag(tag) {
-  var parts = tag.split('.');
-  var key = parts[0];
-  var modifiers = parts.slice(1);
-  
-  if (!obj[key]) return "#" + tag + "#";
-  
-  var selected = obj[key][Math.floor(Math.random() * obj[key].length)];
-  var result = expandRule(selected);
-  
-  // Apply modifiers
-  if (modifiers.includes('capitalize') && result.length > 0) {
-    result = result.charAt(0).toUpperCase() + result.slice(1);
-  }
-  
-  return result;
-}
-
-function displayString() {
-    var randomIndex = Math.floor(Math.random() * obj.origin.length);
-    document.getElementById('text-container').innerHTML = generateString(obj.origin[randomIndex]);
-}
+    function displayString() {
+         var randomIndex = Math.floor(Math.random() * obj.origin.length);
+         document.getElementById('text-container').innerHTML = generateString(obj.origin[randomIndex]);
+    }
 
     displayString();  // call once at the beginning
     setInterval(displayString, 30000);  // call every 30 seconds
-            // Get the modal
-            var modal = document.getElementById("myModal");
 
-            // Get the <span> element that closes the modal
-            var span = document.getElementsByClassName("close")[0];
+    // Get the modal
+    var modal = document.getElementById("myModal");
 
-            // When the user clicks on <span> (x), close the modal
-            span.onclick = function() {
-                modal.style.display = "none";
-            }
+    // Get the <span> element that closes the modal
+    var span = document.getElementsByClassName("close")[0];
 
-            // When the user clicks anywhere outside of the modal, close it
-            window.onclick = function(event) {
-                if (event.target == modal) {
-                    modal.style.display = "none";
-                }
-            }
-
-            // Function to display the about modal
-            function displayAbout() {
-                modal.style.display = "block";
-            }
-		    function goFullscreen() {
-        if (document.documentElement.requestFullscreen) {
-            document.documentElement.requestFullscreen();
-        } else if (document.documentElement.mozRequestFullScreen) { // Firefox
-            document.documentElement.mozRequestFullScreen();
-        } else if (document.documentElement.webkitRequestFullscreen) { // Chrome, Safari and Opera
-            document.documentElement.webkitRequestFullscreen();
-        } else if (document.documentElement.msRequestFullscreen) { // IE/Edge
-            document.documentElement.msRequestFullscreen();
-        }
+    // When the user clicks on <span> (x), close the modal
+    span.onclick = function() {
+         modal.style.display = "none";
     }
 
-    
-</script>
+    // When the user clicks anywhere outside of the modal, close it
+    window.onclick = function(event) {
+         if (event.target == modal) {
+             modal.style.display = "none";
+         }
+    }
 
+    // Function to display the about modal
+    function displayAbout() {
+         modal.style.display = "block";
+    }
 
-<iframe id="IgP8dKVP" frameborder="0" src="./grammar2_files/translateSandbox.html" style="width: 0px; height: 0px; display: none;"></iframe></body></html>
+    function goFullscreen() {
+         if (document.documentElement.requestFullscreen) {
+             document.documentElement.requestFullscreen();
+         } else if (document.documentElement.mozRequestFullScreen) { // Firefox
+             document.documentElement.mozRequestFullScreen();
+         } else if (document.documentElement.webkitRequestFullscreen) { // Chrome, Safari and Opera
+             document.documentElement.webkitRequestFullscreen();
+         } else if (document.documentElement.msRequestFullscreen) { // IE/Edge
+             document.documentElement.msRequestFullscreen();
+         }
+    }
+    </script>
+</body>
+</html>
